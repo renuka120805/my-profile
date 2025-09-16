@@ -1,0 +1,3 @@
+name:renukadevi
+age :20
+college: dr.mgr janaki college
